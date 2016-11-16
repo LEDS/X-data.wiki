@@ -1,1 +1,1 @@
-# Arquitetura do Sofware
+Essa seção apresenta a arquitetura do X-Data
