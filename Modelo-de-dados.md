@@ -13,6 +13,8 @@ Descrição das entidades:
 * Situação:
 * Período:
 * Pessoa:
+* Cor:
+* Sexo:
 * Aluno:
 * Endereço:
 * Município:
