@@ -4,6 +4,17 @@ A imagem abaixo apresenta o diagrama de classes que foi mapeado para o banco de 
 
 ![](https://github.com/LEDS/X-data/blob/master/Modelos/ModeloClasses.png)
 
+Descrição das entidades:
 
-## Carregando os dados no banco
+* Instituição:
+* Campus:
+* Departamento:
+* Curso:
+* Situação:
+* Período:
+* Pessoa:
+* Aluno:
+* Endereço:
+* Município:
+* Estado:  
 
