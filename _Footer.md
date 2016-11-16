@@ -1,0 +1,1 @@
+Lembre-se: A Verdade está no dado!
