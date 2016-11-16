@@ -8,7 +8,7 @@ Descrição das entidades:
 * **Campus**: representa um campus do IF como, por exemplo, Campus Serra. 
 * **Departamento**: representa um departamento ou coordenadoria de um IF como, por exemplo, a Coordenadoria de Informática e Coordenadoria de Automação Industrial.
 * **Curso**: representa um curso ofertado pela Coordenadoria como, por exemplo, o curso técnico de informática.
-* **Situação**: representa as possíveis situações que um aluno pode assumir ao entrar no IF. As situações estão de acordo com os termos definidos pelo MEC:
+* **Situação**: representa as possíveis situações que um aluno pode assumir ao entrar no IF. As situações estão de acordo com os termos definidos pelo **[Manual para cálculo dos indicadores de gestão das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica – 2.0](http://sitesistec.mec.gov.br/images/arquivos/pdf/manual_de_indicadores_da_rfepct_2016.pdf)**::
      + **Matriculado**:
      + **Cancelado**:
      + **Transferido para o Exterior**:
