@@ -9,10 +9,10 @@ Descrição das entidades:
 * **Departamento**: representa um departamento ou coordenadoria de um IF como, por exemplo, a Coordenadoria de Informática e Coordenadoria de Automação Industrial.
 * **Curso**: representa um curso ofertado pela Coordenadoria como, por exemplo, o curso técnico de informática.
 * **Situação**: representa as possíveis situações que um aluno pode assumir ao entrar no IF. As situações estão de acordo com os termos definidos pelo MEC:
-     + Matriculado:
-     + Cancelado:
-     + Transferido para o Exterior:
-     + Evasão:
+     + **Matriculado**:
+     + **Cancelado**:
+     + **Transferido para o Exterior**:
+     + **Evasão**:
 * Período: representa o período que um curso foi ofertado à comunidade.
 * Pessoa: representa um cidadão que se tornou aluno do IF.
 * Cor: representa a cor de uma pessoa. Os valores foram retirados do [Sistema Classificatório de "Cor ou Raça" do IBGE](http://www.ipea.gov.br/portal/images/stories/PDFs/TDs/td_0996.pdf).
