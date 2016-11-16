@@ -2,7 +2,7 @@ O projeto X-data visa desenvolver um sistema de BI com os dados educacionais do 
 
 O X-Data tem como objetivo facilitar o entendimento dos **fatores que estão atrelados a evasão dos estudantes Institutos Federais**. Esse projeto é da responsabilidades dos  GERA e [Leds](http://leds.sr.ifes.edu.br/).
 
-O X-Data possui um conjunto de relatórios que estão presentes no **Manual para cálculo dos indicadores de gestão das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica – 2.0**:
+O X-Data possui um conjunto de relatórios que estão presentes no **[Manual para cálculo dos indicadores de gestão das Instituições da Rede Federal de Educação Profissional, Científica e Tecnológica – 2.0](http://sitesistec.mec.gov.br/images/arquivos/pdf/manual_de_indicadores_da_rfepct_2016.pdf)**:
 
 * Taxa de Evasão
 * Taxa de Retenção
