@@ -19,7 +19,7 @@ Essa seção apresenta os procedimentos para instalar e utilizar o X-Data.
 
 * Entrar na pasta sql. 
 * Copiar o arquivo db.json para a pasta xdata
-* Executar o comando: python manage.py loaddata db.json
+* Executar o comando: **python manage.py loaddata db.json**
 
 That's all Folks!
  
